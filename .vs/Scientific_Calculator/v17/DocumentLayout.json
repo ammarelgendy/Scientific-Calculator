@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|c:\\users\\dell\\source\\repos\\scientific_calculator\\scientific_calculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|solutionrelative:scientific_calculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\scientific_calculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|solutionrelative:scientific_calculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|c:\\users\\dell\\source\\repos\\scientific_calculator\\scientific_calculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|solutionrelative:scientific_calculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|c:\\users\\dell\\source\\repos\\scientific_calculator\\scientific_calculator\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|solutionrelative:scientific_calculator\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|c:\\users\\dell\\source\\repos\\scientific_calculator\\scientific_calculator\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|solutionrelative:scientific_calculator\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Scientific_Calculator||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B20E3A0-F6F6-47A4-A857-317675FAD3A2}|Scientific_Calculator\\Scientific_Calculator.csproj|c:\\users\\dell\\source\\repos\\scientific_calculator\\scientific_calculator\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Scientific_Calculator",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Scientific_Calculator.csproj",
+              "RelativeDocumentMoniker": "Scientific_Calculator\\Scientific_Calculator.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Scientific_Calculator.csproj",
+              "RelativeToolTip": "Scientific_Calculator\\Scientific_Calculator.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-23T16:35:38.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Scientific_Calculator\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Form1.Designer.cs",
+              "RelativeToolTip": "Scientific_Calculator\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T16:35:25.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Form1.resx",
+              "RelativeDocumentMoniker": "Scientific_Calculator\\Form1.resx",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Form1.resx",
+              "RelativeToolTip": "Scientific_Calculator\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-23T16:35:22.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Program.cs",
+              "RelativeDocumentMoniker": "Scientific_Calculator\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Program.cs",
+              "RelativeToolTip": "Scientific_Calculator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T16:35:17.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Form1.cs",
+              "RelativeDocumentMoniker": "Scientific_Calculator\\Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Form1.cs",
+              "RelativeToolTip": "Scientific_Calculator\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T12:27:08.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Form1.cs",
+              "RelativeDocumentMoniker": "Scientific_Calculator\\Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Scientific_Calculator\\Scientific_Calculator\\Form1.cs [Design]",
+              "RelativeToolTip": "Scientific_Calculator\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T12:21:03.408Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
